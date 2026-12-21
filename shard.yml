@@ -1,0 +1,10 @@
+name: ara3424
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Beans & Peas Care Coach — plans a gentle care routine for bean rows: sessions, minutes per plant and review time (ARA 3424, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3424:
+    main: src/main.cr
